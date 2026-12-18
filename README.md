@@ -18,3 +18,10 @@ Catálogo sencillo de eventos hecho con HTML semántico y diseño adaptable para
 5. Navega con `Tab` y `Shift + Tab` en ambas páginas para verificar que el foco de teclado es visible y sigue el orden del documento.
 
 Todos los datos son ficticios.
+
+## Repositorios y enlaces
+
+- API: https://github.com/alexticonaflores5-tech/eventosusfa-api
+- SPA: https://github.com/alexticonaflores5-tech/eventosusfa-spa
+- Web: https://github.com/alexticonaflores5-tech/eventosusfa-web
+- Despliegue SPA (Vercel): https://eventosusfa-spa-five.vercel.app/
